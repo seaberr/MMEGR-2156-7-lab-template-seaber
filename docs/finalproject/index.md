@@ -52,17 +52,17 @@ Present your problem and proposed solution to the class next week for feedback.
 ## Goal: Finalize and manufacture your prototype.
 ## Worksheets
 ### Jack's Feedback
-![MEGR 2156-7 Title](IMG_7547.jpg)
-![MEGR 2156-7 Title](IMG_7548.jpg)
+![MEGR 2156-7 Title](IMG_7547.JPG)
+![MEGR 2156-7 Title](IMG_7548.JPG)
 #### My Takeaways
 Jack told me the most innovative part of my design was the flaw. This shows a failure on my part to explain much why my design is unique and better. I will take this into account when I rework my design. He wants me to make it more ergonomic which is what I was planning on and He also suggested I not use PETG because it is not safe. I don't care about the cup being made of PETG because I don't care about having low T
 ### Saniyah's Feedback
 ![MEGR 2156-7 Title](IMG_7549.jpg)
-![MEGR 2156-7 Title](IMG_7550.jpg)
+![MEGR 2156-7 Title](IMG_7550.JPG)
 #### My Takeaways
 Saniyah understood more my creativity with how the infill makes the cup insulated and that with 3d Printing technology you can optimize the infill for thermal efficinecy. She did not like the design so I need to improve on that aspect.
 ### Josef's Feedback
-![MEGR 2156-7 Title](IMG_7551.jpg)
+![MEGR 2156-7 Title](IMG_7551.JPG)
 ![MEGR 2156-7 Title](IMG_7552.jpg)
 #### My Takeaways
 Josef said my screw on lid Needed better clearance which I will make happen. He expressed I need to worry about safety of the materials Aswell as the build quality. He said that I could possibly modify the design to work for people with diablities.
@@ -84,7 +84,7 @@ I improved the Ergonomics of my design Aswell as the Lids Mechanical Locking sys
 ![MEGR 2156-7 Title](WIN_20261123_19_23_22_Pro.jpg)
 ![MEGR 2156-7 Title](WIN_20261123_19_25_21_Pro.jpg)
 ### Presentation Preparation
-![MEGR 2156-7 Title](TheCup.jpg)
+![MEGR 2156-7 Title](TheCup.JPG)
 ## Parametric Design
 ![MEGR 2156-7 Title](Screenshot%202026-11-24%20120657.png)
 ![MEGR 2156-7 Title](Screenshot%202026-11-24%20120652.png)
