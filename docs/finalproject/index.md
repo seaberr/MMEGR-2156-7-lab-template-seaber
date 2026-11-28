@@ -68,7 +68,7 @@ Saniyah understood more my creativity with how the infill makes the cup insulate
 Josef said my screw on lid Needed better clearance which I will make happen. He expressed I need to worry about safety of the materials Aswell as the build quality. He said that I could possibly modify the design to work for people with diablities.
 ## Refinement
 ### What DID I Improve
-I improved the Ergonomics of my design 
+I improved the Ergonomics of my design Aswell as the Lids Mechanical Locking system. The first thing I did was I enlarged the Lid to a reasonable size and then I Added a rim to it. The rim extends out of where the former top used to be and was sized to make the outside edges of the top protrude from the cup to make gripping it easier for old people. THe next thing I enlarged the cup and rounded the bottom edges so it looks more elegant while also maintaining the important stability. I added a handle big enough and comfortable enough for a hand or a couple fingers as you may want. I also researched about infill, and I leaned the less I do the better because it will be more insulative so I adjusted that to what I thought would be minimum for a stable product this also reduced cost.
 ## Documentation
 ![MEGR 2156-7 Title](IMG_7482%20(1).JPEG)
 ![MEGR 2156-7 Title](IMG_7481%20(1).JPEG)
@@ -103,10 +103,5 @@ I improved the Ergonomics of my design
 The problem and motivation
 Your 3D-printed solution
 How both FDM and SLA technologies were utilized
-
-## Final Project Deliverables
-Your submission must include the following:
-![MEGR 2156-7 Title](IMG_7509.JPEG)
-![MEGR 2156-7 Title](IMG_7513.JPEG)
 ## Lessons Learned
 Through this project I learned that when you do a full and complete design process for something that is supposed to have a real function and has different variables such as material the complexity goes up exponentially. This project took me some time, and I do have some regrets and things that I would have done differently next time. I find this most evident when it comes to my design. I did not create something different enough that truly tested my creativity and engineering skills. I still have plenty of projects where I can utilize what I learned in this class to do just that. This project took me Probably in total 36 hours, but I believe this could be shrunk if I did more research rather than attempting to learn everything from my prototype.
