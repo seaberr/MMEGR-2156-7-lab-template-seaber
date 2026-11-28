@@ -67,8 +67,8 @@ Saniyah understood more my creativity with how the infill makes the cup insulate
 #### My Takeaways
 Josef said my screw on lid Needed better clearance which I will make happen. He expressed I need to worry about safety of the materials Aswell as the build quality. He said that I could possibly modify the design to work for people with diablities.
 ## Refinement
-Address issues or improvements based on feedback and testing.
-Re-model and re-print components as needed.
+### What DID I Improve
+I improved the Ergonomics of my design 
 ## Documentation
 ![MEGR 2156-7 Title](IMG_7482%20(1).JPEG)
 ![MEGR 2156-7 Title](IMG_7481%20(1).JPEG)
@@ -95,13 +95,11 @@ Re-model and re-print components as needed.
 ![MEGR 2156-7 Title](Screenshot%202026-11-24%cup.png)
 ![MEGR 2156-7 Title](Screenshot%202026-11-24%20121204.png)
 ![MEGR 2156-7 Title](Screenshot%202026-11-24%20121130.png)
-Include at least one parametric feature in your 3D model (e.g., variable dimensions controlled by parameters).
-#### 3d Print video
-https://youtu.be/wpEYsXbS1Ls
+## 3d Print video
+[3d Printing Video Linked](https://youtu.be/wpEYsXbS1Ls))
 
 ## Final Video
 [1–2 minute video summarizing your work.](https://youtu.be/qxB4KaDcXPo)
-## Include:
 The problem and motivation
 Your 3D-printed solution
 How both FDM and SLA technologies were utilized
@@ -110,3 +108,5 @@ How both FDM and SLA technologies were utilized
 Your submission must include the following:
 ![MEGR 2156-7 Title](IMG_7509.JPEG)
 ![MEGR 2156-7 Title](IMG_7513.JPEG)
+## Lessons Learned
+Through this project I learned that when you do a full and complete design process for something that is supposed to have a real function and has different variables such as material the complexity goes up exponentially. This project took me some time, and I do have some regrets and things that I would have done differently next time. I find this most evident when it comes to my design. I did not create something different enough that truly tested my creativity and engineering skills. I still have plenty of projects where I can utilize what I learned in this class to do just that. This project took me Probably in total 36 hours, but I believe this could be shrunk if I did more research rather than attempting to learn everything from my prototype.
