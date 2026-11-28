@@ -40,7 +40,7 @@ Research shrinkage behavior and dimensional accuracy in SLA resin prints, and do
 ## Testing Critical Features
 #### Print or cut test pieces of challenging features (e.g., snap fits, press fits, or interlocking joints) to verify tolerances.
 ## Video Presentation
-[Create a 30-second video explaining the selected problem in detail.](https://youtu.be/MX7zzdo3BTU)
+[Create a 30-second video explaining the selected problem in detail. Linked](https://youtu.be/MX7zzdo3BTU)
 ## Documentation
 ### Record your full process in your portfolio, including notes, research, images, and early models.
 ![MEGR 2156-7 Title](IMG_7369.JPEG)
