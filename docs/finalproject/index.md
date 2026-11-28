@@ -10,11 +10,10 @@ Goal: I am a clumsy fella. I am always knocking over my drinks on my desk. I sti
 
 ## SLA Shrinkage:
 Research shrinkage behavior and dimensional accuracy in SLA resin prints, and document how this may affect your prototype’s design and assembly. Include key findings in your portfolio (e.g., typical shrinkage percentages, strategies for compensation, material differences).
-![MEGR 2156-7 Title](IMG_7509.JPEG)
-![MEGR 2156-7 Title](IMG_7513.JPEG)
 ![MEGR 2156-7 Title](IMG_7522.JPEG)
 ![MEGR 2156-7 Title](IMG_7521.JPEG)
 ![MEGR 2156-7 Title](IMG_7519.JPEG)
+![MEGR 2156-7 Title](IMG_7545.jpg)
 
 ## Problem Definition
 
@@ -96,3 +95,5 @@ How both FDM and SLA technologies were utilized
 
 ## Final Project Deliverables
 Your submission must include the following:
+![MEGR 2156-7 Title](IMG_7509.JPEG)
+![MEGR 2156-7 Title](IMG_7513.JPEG)
