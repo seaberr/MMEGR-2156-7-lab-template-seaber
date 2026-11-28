@@ -9,7 +9,7 @@ Goal: I am a clumsy fella. I am always knocking over my drinks on my desk. I sti
 
 
 ## SLA Shrinkage:
-Research shrinkage behavior and dimensional accuracy in SLA resin prints, and document how this may affect your prototype’s design and assembly. Include key findings in your portfolio (e.g., typical shrinkage percentages, strategies for compensation, material differences).
+When I see my dimensions when modeling I chose not to do anything because I knew the SLA shrinkage could depend on which way you printed it. I chose to print mine vertically to receive a more predictable result from my sanity. The interesting part was that I started out with everything unchanged on the prototype when it comes to the dimensions and bost parts shrunk the same ammount. The thread of the FDM cup shrunk just as much as the outer thresd of the SLA which made it 
 ![MEGR 2156-7 Title](IMG_7522.JPEG)
 ![MEGR 2156-7 Title](IMG_7521.JPEG)
 ![MEGR 2156-7 Title](IMG_7519.JPEG)
@@ -51,8 +51,21 @@ Present your problem and proposed solution to the class next week for feedback.
 
 ## Goal: Finalize and manufacture your prototype.
 ## Worksheets
-Include images of peer feedback
-Write Individual Reflections on the feedback
+### Jack's Feedback
+![MEGR 2156-7 Title](IMG_7547.jpg)
+![MEGR 2156-7 Title](IMG_7548.jpg)
+#### My Takeaways
+Jack told me the most innovative part of my design was the flaw. This shows a failure on my part to explain much why my design is unique and better. I will take this into account when I rework my design. He wants me to make it more ergonomic which is what I was planning on and He also suggested I not use PETG because it is not safe. I don't care about the cup being made of PETG because I don't care about having low T
+### Saniyah's Feedback
+![MEGR 2156-7 Title](IMG_7549.jpg)
+![MEGR 2156-7 Title](IMG_7550.jpg)
+#### My Takeaways
+Saniyah understood more my creativity with how the infill makes the cup insulated and that with 3d Printing technology you can optimize the infill for thermal efficinecy. She did not like the design so I need to improve on that aspect.
+### Josef's Feedback
+![MEGR 2156-7 Title](IMG_7551.jpg)
+![MEGR 2156-7 Title](IMG_7552.jpg)
+#### My Takeaways
+Josef said my screw on lid Needed better clearance which I will make happen. He expressed I need to worry about safety of the materials Aswell as the build quality. He said that I could possibly modify the design to work for people with diablities.
 ## Refinement
 Address issues or improvements based on feedback and testing.
 Re-model and re-print components as needed.
