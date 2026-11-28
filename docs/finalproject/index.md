@@ -87,7 +87,7 @@ I improved the Ergonomics of my design Aswell as the Lids Mechanical Locking sys
 ![MEGR 2156-7 Title](WIN_20261123_19_23_22_Pro.jpg)
 ![MEGR 2156-7 Title](WIN_20261123_19_25_21_Pro.jpg)
 ### Presentation Preparation
-![MEGR 2156-7 Title](TheCup.JPG)
+![MEGR 2156-7 Title](TheCup.jpg)
 ## Parametric Design
 ![MEGR 2156-7 Title](Screenshot%202026-11-24%20120657.png)
 ![MEGR 2156-7 Title](Screenshot%202026-11-24%20120652.png)
