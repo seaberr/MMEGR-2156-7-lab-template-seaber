@@ -20,18 +20,18 @@ When I see my dimensions when modeling I chose not to do anything because I knew
 I find this an interesting take because I am required to use manufacturing processes that have a very low barrier to entry and that might help me with this.
 #### Water Bottles always dent
 I could design a shock resistant water bottle because I know from experience this is a real issue that I faced from my last water bottle.
-#### 
+#### Water bottles are to heavy
+I could design a new Plastic water bottle that has insulation and is light compared to its metal counterparts since it will be 3d printed.
 ## Problem Selection 
 #### Select one problem that can be addressed using manufacturing processes used in class. Explain how and why you want to solve this problem.
 Making a Hollow shape can be difficult with FDM 3d printing it can be made easy. Most water bottles have a hollow layer in between the inner and outer shell. This takes equipment that costs hundreds of thousands of dollars. With the Prusa 3d Printers we are able to emulate a Factory level thermal insulation for a water bottle for the fraction of the price. 
 ## Concept Development
 
- Generate a sketch or rough model of your overall design.
- Create a 3D model of your prototype based on feedback from peers.
- Ensure your design is feasible for manufacturing (consider clearances, tolerances, and material properties).
+![MEGR 2156-7 Title](IMG_7557.jpg)
 
 ## Testing Critical Features
-#### Print or cut test pieces of challenging features (e.g., snap fits, press fits, or interlocking joints) to verify tolerances.
+#### Did the Tolerances work? 
+No They were to lose. Based on the shrinkage It seems that it will be quite difficult to have them interface well, but I plan on changing the dimension of the FDM cup part of the print because that might be easiest to reprint if it does not work for some reason.
 ## Video Presentation
 [Create a 30-second video explaining the selected problem in detail. Linked](https://youtu.be/MX7zzdo3BTU)
 ## Documentation
