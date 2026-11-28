@@ -3,7 +3,7 @@
 # Part 1 Define the problem and rough prototype
 
 ## Objective: Choose a problem that can be addressed with 3D printing and develop an initial design concept.
-Goal: I am a clumsy fella. I am always knocking over my drinks on my desk. I still like enjoying a beverage while I work. The reality is I don't know It I can afford to waste my money on buying an expensive cup that doesn't meet my specifications. My goal is to create a mug that had a screw on lid for safety and is made out of two different materials.
+Goal: I am a clumsy fella. I am always knocking over my drinks on my desk. I still like enjoying a beverage while I work. The reality is I don't know It I can afford to waste my money on buying an expensive cup that doesn't meet my specifications. My goal is to create a mug that had a screw on lid for safety and is made out of two different materials. I also Knew that With FDM 3d printing of a cup we could make it hold drinks of different temperatures insulated to the ambient with certain Infill amounts.
 
 ## Spiral Design Process:
 
@@ -16,11 +16,13 @@ When I see my dimensions when modeling I chose not to do anything because I knew
 ![MEGR 2156-7 Title](IMG_7545.jpg)
 
 ## Problem Definition
-
-#### Identify and describe in detail several problems (3 minimum) you find interesting or worth solving. Use clear headers and full sentences in your documentation.
+### Identify and describe in detail several problems (3 minimum) you find interesting or worth solving. Use clear headers and full sentences in your documentation.
+#### Thermal efficient water bottle hard to manufacture cheaply
+#### 
+####
 ## Problem Selection 
 #### Select one problem that can be addressed using manufacturing processes used in class. Explain how and why you want to solve this problem.
-
+Making a Hollow shape can be difficult with FDM 3d printing it can be made easy. Most water bottles have a hollow layer in between the inner and outer shell. This takes equipment that costs hundreds of thousands of dollars. With the Prusa 3d Printers we are able to emulate a Factory level thermal insulation for a water bottle for the fraction of the price. 
 ## Concept Development
 
  Generate a sketch or rough model of your overall design.
