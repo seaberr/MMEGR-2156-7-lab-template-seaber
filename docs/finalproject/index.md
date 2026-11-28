@@ -1,14 +1,5 @@
 ![MEGR 2156-7 Title](MEES_Logo_Standard.png)
 ## Final Project 
-
-
-
-## Objectives
-
-
-## Problem to Solve
-
-
 # Part 1 Define the problem and rough prototype
 
 ## Objective: Choose a problem that can be addressed with 3D printing and develop an initial design concept.
@@ -97,8 +88,7 @@ Include at least one parametric feature in your 3D model (e.g., variable dimensi
 https://youtu.be/wpEYsXbS1Ls
 
 ## Final Video
-
-Produce a 1–2 minute video summarizing your work.
+[1–2 minute video summarizing your work.](https://youtu.be/qxB4KaDcXPo)
 ## Include:
 The problem and motivation
 Your 3D-printed solution
