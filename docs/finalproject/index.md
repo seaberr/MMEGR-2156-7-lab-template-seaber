@@ -16,10 +16,11 @@ When I see my dimensions when modeling I chose not to do anything because I knew
 ![MEGR 2156-7 Title](IMG_7545.jpg)
 
 ## Problem Definition
-### Identify and describe in detail several problems (3 minimum) you find interesting or worth solving. Use clear headers and full sentences in your documentation.
 #### Thermal efficient water bottle hard to manufacture cheaply
+I find this an interesting take because I am required to use manufacturing processes that have a very low barrier to entry and that might help me with this.
+#### Water Bottles always dent
+I could design a shock resistant water bottle because I know from experience this is a real issue that I faced from my last water bottle.
 #### 
-####
 ## Problem Selection 
 #### Select one problem that can be addressed using manufacturing processes used in class. Explain how and why you want to solve this problem.
 Making a Hollow shape can be difficult with FDM 3d printing it can be made easy. Most water bottles have a hollow layer in between the inner and outer shell. This takes equipment that costs hundreds of thousands of dollars. With the Prusa 3d Printers we are able to emulate a Factory level thermal insulation for a water bottle for the fraction of the price. 
