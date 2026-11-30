@@ -54,12 +54,12 @@ Humorous PETREL
 #### Build orientation and reasoning.
 One click figured this out. I also edited the support type to keep them out of my fit.
 #### Layout on build plate
-![MEGR 2156-7 Title](IMG_7127.JPG)
-#### Support settings and wall thickness.
 
+#### Support settings and wall thickness.
+![MEGR 2156-7 Title](IMG_7126.JPEG)
 #### Layer height and print time.
 0.25mm  1h 36m
-![MEGR 2156-7 Title](IMG_7126.JPG)
+![MEGR 2156-7 Title](IMG_7126.JPEG)
 ![MEGR 2156-7 Title](IMG_7134.JPG)
 ![MEGR 2156-7 Title](IMG_7135.JPG)
 ![MEGR 2156-7 Title](IMG_7136.JPG)
