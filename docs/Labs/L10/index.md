@@ -37,7 +37,7 @@ In the topics this week we briefly discussed using ai to make a cad model and 3d
 ![MEGR 2156-7 Title](IMG_7568.JPEG)
 
 #### What tolerances did you apply?
-
+RC2
 #### How did you determine if the design would achieve the RC 2 fit?
 
 The program did this
