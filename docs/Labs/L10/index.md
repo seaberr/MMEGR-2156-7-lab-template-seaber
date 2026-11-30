@@ -79,19 +79,17 @@ Note the allowable clearance for shrinkage.
 ## Fit Test (20%)
 
 
-Use digital calipers to measure:
+### Use digital calipers to measure:
 ![MEGR 2156-7 Title](measure1.jpg)
-Hole/slot diameter or width
+### Hole/slot diameter or width
+actual 9.46 specified 9.49
+### Shaft/insert diameter or width
+actual 9.49 specified 9.63
+### Compare your measurements to the RC 2 tolerance range.
+The Hole shrunk vastly more than the cylinder. RC2 Tolerances does not predict this.
+### Document whether the parts slide smoothly but locate accurately as intended.
+The parts slide very well after a little persuation initially.
 
-Shaft/insert diameter or width
-
-Compare your measurements to the RC 2 tolerance range.
-
-Document whether the parts slide smoothly but locate accurately as intended.
-
-Show your final parts in class for verification.
-
-Note: Credit will not be given for parts that lack a meaningful or creative purpose. Your design must demonstrate applied understanding of an RC 2 sliding fit in a useful or innovative artifact.
 ## Lessons Learned
 
 I spent 7 hours working on this assignment. I came up with the idea after seeing what Dr Fagan showed us about using ai. I tested the limits however I believe using the ai to use RC2 tolerances Neutered my propts power of making a perfect part. The problem was the part did not fit to gether perfectly but no one elses did either.#### Reflect on your process:
