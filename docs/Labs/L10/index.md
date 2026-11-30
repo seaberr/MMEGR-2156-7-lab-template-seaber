@@ -92,31 +92,11 @@ Document whether the parts slide smoothly but locate accurately as intended.
 Show your final parts in class for verification.
 
 Note: Credit will not be given for parts that lack a meaningful or creative purpose. Your design must demonstrate applied understanding of an RC 2 sliding fit in a useful or innovative artifact.
+## Lessons Learned
 
-## Lessons Learned (10%)
-#### Reflect on your process:
+I spent 7 hours working on this assignment. I came up with the idea after seeing what Dr Fagan showed us about using ai. I tested the limits however I believe using the ai to use RC2 tolerances Neutered my propts power of making a perfect part. The problem was the part did not fit to gether perfectly but no one elses did either.#### Reflect on your process:
 The process was pretty easy
 #### What challenges arose in achieving the RC 2 fit?
 I had challenges with time, and I had to figure out how to get into the lab to do my print this weekend.
 #### Did surface roughness, printer calibration, or curing affect the fit?
-
-#### How could you improve accuracy next time?
-
-#### Include total time spent and any resources used.
-
-#### Documentation and Submission
-Your documentation must include headers and images for each section:
-
-Research and Planning
-
-CAD Design
-
-Preprocessing
-
-Post-Processing
-
-Fit Test
-
-## Lessons Learned
-
-I spent 7 hours working on this assignment. I came up with the idea after seeing what Dr Fagan showed us about using ai. I tested the limits however I believe using the ai to use RC2 tolerances Neutered my propts power of making a perfect part. The problem was the part did not fit to gether perfectly but no one elses did either
+Yes, I had to sand it a little bit.
