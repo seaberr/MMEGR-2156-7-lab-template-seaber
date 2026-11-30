@@ -44,9 +44,9 @@ The program did this
 ![MEGR 2156-7 Title](Screenshot%202026-11-29%20212938.png)
 ### Preprocessing for 3D Printing (10%)
 #### Document the 3D printing setup in PreForm or your slicer of choice:
-![MEGR 2156-7 Title](IMG_7125.JPG)
-![MEGR 2156-7 Title](IMG_7125.JPG)
-![MEGR 2156-7 Title](IMG_7126.JPG)
+![MEGR 2156-7 Title](IMG_7125.JPEG)
+![MEGR 2156-7 Title](IMG_7125.JPEG)
+![MEGR 2156-7 Title](IMG_7126.JPEG)
 ![MEGR 2156-7 Title](IMG_7128.JPG)
 ![MEGR 2156-7 Title](IMG_7129.JPG)
 #### Machine name.
