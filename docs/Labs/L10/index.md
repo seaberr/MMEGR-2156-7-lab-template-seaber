@@ -1,12 +1,10 @@
 ![MEGR 2156-7 Title](MEES_Logo_Standard.png)
 # Lab 10 – Assignment-RC2 Sliding Fit Design and Verifaction
-### Research and Planning (10%)
+## Research and Planning (10%)
 Research the ASME RC 2 sliding fit specification in the Machinery’s Handbook.
 
 #### Determine the appropriate tolerance range (clearance limits) for your chosen nominal size.
 Hole diameter
-
-
 
 1.0000–1.0005 in
 
@@ -22,7 +20,7 @@ Diametral clearance
 #### Include a short paragraph describing where this type of fit would be used in real-world applications.
 I will be creating a spiral fit where a pin slides in spiral.
 Research shrinking or expansion of the resin prints, use this to compensate for the fits.
-### CAD Design (40%)
+## CAD Design
 Create a CAD model of two parts:
 In the topics this week we briefly discussed using ai to make a cad model and 3d print it. I took all of my criteria given and this includes the RC2 specs and entered it into Claude to make my design. Below is the Prompt I used and what I received back as a result. I chose to do this because many of the assignments I have done throughout this couse were just like this and I wanted to test doing something different.
 ![MEGR 2156-7 Title](Screenshot_3-11-2026_193813_claude.ai.jpeg)
@@ -42,7 +40,9 @@ RC2
 
 The program did this
 ![MEGR 2156-7 Title](Screenshot%202026-11-29%20212938.png)
-### Preprocessing for 3D Printing (10%)
+
+## Preprocessing for 3D Printing
+
 #### Document the 3D printing setup in PreForm or your slicer of choice:
 ![MEGR 2156-7 Title](IMG_7125.JPEG)
 ![MEGR 2156-7 Title](IMG_7125.JPEG)
@@ -60,28 +60,24 @@ One click figured this out. I also edited the support type to keep them out of m
 #### Layer height and print time.
 0.25mm  1h 36m
 ![MEGR 2156-7 Title](IMG_7126.JPG)
-#### Screenshot the slice preview with key parameters.
-
-Note the total volume.
-Note the allowable clearance for shrinkage.
-### Post-Processing (10%)
-Take pictures showing support removal, wash, and cure stages.
-
-Comment on surface finish, accuracy, and any deformation.
-
-Record any dimensional deviations after curing or sanding.
-
-### Fit Test (20%)
-
 ![MEGR 2156-7 Title](IMG_7134.JPG)
 ![MEGR 2156-7 Title](IMG_7135.JPG)
 ![MEGR 2156-7 Title](IMG_7136.JPG)
 ![MEGR 2156-7 Title](IMG_7137.JPG)
 ![MEGR 2156-7 Title](IMG_7138.JPG)
 ![MEGR 2156-7 Title](IMG_7139.JPG)
+
+#### Screenshot the slice preview with key parameters.
+
+Note the total volume.
+Note the allowable clearance for shrinkage.
+## Post-Processing (10%)
 ![MEGR 2156-7 Title](IMG_7149.JPG)
 ![MEGR 2156-7 Title](IMG_7150.JPEG)
 ![MEGR 2156-7 Title](IMG_7151.JPEG)
+
+## Fit Test (20%)
+
 
 Use digital calipers to measure:
 
@@ -97,7 +93,7 @@ Show your final parts in class for verification.
 
 Note: Credit will not be given for parts that lack a meaningful or creative purpose. Your design must demonstrate applied understanding of an RC 2 sliding fit in a useful or innovative artifact.
 
-### Lessons Learned (10%)
+## Lessons Learned (10%)
 #### Reflect on your process:
 The process was pretty easy
 #### What challenges arose in achieving the RC 2 fit?
