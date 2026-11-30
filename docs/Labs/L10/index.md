@@ -27,11 +27,14 @@ Create a CAD model of two parts:
 In the topics this week we briefly discussed using ai to make a cad model and 3d print it. I took all of my criteria given and this includes the RC2 specs and entered it into Claude to make my design. Below is the Prompt I used and what I received back as a result. I chose to do this because many of the assignments I have done throughout this couse were just like this and I wanted to test doing something different.
 ![MEGR 2156-7 Title](Screenshot_3-11-2026_193813_claude.ai.jpeg)
 ![MEGR 2156-7 Title](Screenshot_3-11-2026_193835_claude.ai.jpeg)
-
+![MEGR 2156-7 Title](Screenshot%202026-11-29%20190645.png)
+![MEGR 2156-7 Title](Screenshot%202026-11-29%20203515.png)
 #### Part A: Hole or slot feature
-
+![MEGR 2156-7 Title](IMG_7565.JPEG)
+![MEGR 2156-7 Title](IMG_7566.JPEG)
 #### Part B: Shaft or insert feature
-
+![MEGR 2156-7 Title](IMG_7567.JPEG)
+![MEGR 2156-7 Title](IMG_7568.JPEG)
 #### Use constraints and dimensioning to control geometry precisely.
 
 #### Apply the RC 2 sliding fit tolerance range to determine your target dimensions.
