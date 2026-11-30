@@ -47,19 +47,19 @@ The program did this
 ![MEGR 2156-7 Title](IMG_7125.JPG)
 ![MEGR 2156-7 Title](IMG_7125.JPG)
 ![MEGR 2156-7 Title](IMG_7126.JPG)
-![MEGR 2156-7 Title](IMG_7127.JPG)
 ![MEGR 2156-7 Title](IMG_7128.JPG)
 ![MEGR 2156-7 Title](IMG_7129.JPG)
 #### Machine name.
-
+Humorous PETREL
 #### Build orientation and reasoning.
-
-#### Layout on build plate (2–4 student parts per plate).
-
+One click figured this out. I also edited the support type to keep them out of my fit.
+#### Layout on build plate
+![MEGR 2156-7 Title](IMG_7127.JPG)
 #### Support settings and wall thickness.
 
 #### Layer height and print time.
-
+0.25mm  1h 36m
+![MEGR 2156-7 Title](IMG_7126.JPG)
 #### Screenshot the slice preview with key parameters.
 
 Note the total volume.
