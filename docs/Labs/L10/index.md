@@ -35,27 +35,12 @@ In the topics this week we briefly discussed using ai to make a cad model and 3d
 #### Part B: Shaft or insert feature
 ![MEGR 2156-7 Title](IMG_7567.JPEG)
 ![MEGR 2156-7 Title](IMG_7568.JPEG)
-#### Use constraints and dimensioning to control geometry precisely.
-
-#### Apply the RC 2 sliding fit tolerance range to determine your target dimensions.
-
-#### Include screenshots showing:
-
-#### Key dimensions and how they correspond to the RC 2 clearance limits
-
-#### How you accounted for potential printing or curing variation
-
-#### The overall assembled fit in CAD (exploded and assembled views)
-
-#### Document your decision-making process:
-
-#### What nominal size did you select?
 
 #### What tolerances did you apply?
 
 #### How did you determine if the design would achieve the RC 2 fit?
 
-
+The program did
 
 ### Preprocessing for 3D Printing (10%)
 #### Document the 3D printing setup in PreForm or your slicer of choice:
