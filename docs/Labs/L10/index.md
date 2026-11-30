@@ -80,7 +80,7 @@ Note the allowable clearance for shrinkage.
 
 
 Use digital calipers to measure:
-![MEGR 2156-7 Title](measurement.jpg)
+![MEGR 2156-7 Title](measure1.jpg)
 Hole/slot diameter or width
 
 Shaft/insert diameter or width
