@@ -40,8 +40,8 @@ In the topics this week we briefly discussed using ai to make a cad model and 3d
 
 #### How did you determine if the design would achieve the RC 2 fit?
 
-The program did
-
+The program did this
+![MEGR 2156-7 Title](Screenshot%202026-11-29%20212938.png)
 ### Preprocessing for 3D Printing (10%)
 #### Document the 3D printing setup in PreForm or your slicer of choice:
 ![MEGR 2156-7 Title](IMG_7125.JPG)
